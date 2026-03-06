@@ -1,4 +1,4 @@
-🧠 Memory Challenge Game (Python)
+# 🧠 Memory Challenge Game (Python)
 
 A simple command-line memory game built with Python.
 The program shows a sequence of numbers for a few seconds, and the player must remember and repeat the sequence correctly. As the game progresses, the sequence becomes longer and more challenging.
